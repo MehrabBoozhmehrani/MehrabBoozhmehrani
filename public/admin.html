@@ -1,0 +1,37 @@
+<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Admin</title>
+<style>
+:root{--navy:#07192D;--teal:#399CA2;--gold:#E6A943;--ice:#EFF5F9;--mist:#B5C8CC;--slate:#64707E}
+*{box-sizing:border-box}body{margin:0;background:var(--navy);color:var(--ice);font-family:Vazirmatn,Tahoma,system-ui,sans-serif;padding:24px}
+.box{max-width:860px;margin:auto}h1{color:var(--gold)}input,textarea{width:100%;background:#0d2a44;color:var(--ice);border:1px solid var(--slate);border-radius:6px;padding:8px;font:inherit;direction:auto}
+label{display:block;margin:8px 0;color:var(--mist);font-size:13px}fieldset{border:1px solid var(--slate);border-radius:10px;margin:10px 0;padding:8px 14px}legend{color:var(--teal);font-weight:700;padding:0 6px}
+button{background:var(--gold);color:var(--navy);border:0;border-radius:6px;padding:6px 16px;font:700 14px inherit;cursor:pointer;margin:4px}button.s{background:var(--mist)}button.x{background:#c4574f;color:#fff}
+.bar{position:sticky;top:0;background:var(--navy);padding:10px 0;z-index:5;display:flex;gap:8px;align-items:center}#msg{color:var(--teal)}a{color:var(--gold)}
+#login{max-width:340px;margin:12vh auto}</style></head><body><div class="box">
+<div id="login"><h1>ورود مدیر / Admin</h1><label>Username<input id="u" autocomplete="username"></label><label>Password<input id="p" type="password" autocomplete="current-password"></label><button id="go">ورود / Login</button> <span id="err" style="color:#f08a80"></span></div>
+<div id="ed" hidden><div class="bar"><h1 style="margin:0;font-size:20px">پنل مدیریت</h1><button id="save">ذخیره / Save</button><a href="/" target="_blank">مشاهده سایت ↗</a><span id="msg"></span></div><div id="form"></div></div></div>
+<script>
+const $=id=>document.getElementById(id);let data,token=sessionStorage.t;
+const mk=(t,x)=>Object.assign(document.createElement(t),x||{});
+const blank=v=>typeof v==='string'?'':Array.isArray(v)?[]:Object.fromEntries(Object.entries(v).map(([k,x])=>[k,blank(x)]));
+function node(par,key,val){
+  if(typeof val==='string'){const l=mk('label',{textContent:key}),i=mk(val.length>70?'textarea':'input',{value:val});if(i.tagName==='TEXTAREA')i.rows=4;i.oninput=()=>par[key]=i.value;l.append(i);return l}
+  const f=mk('fieldset'),lg=mk('legend',{textContent:key});f.append(lg);
+  if(Array.isArray(val)){
+    val.forEach((v,i)=>{const w=mk('div');w.append(node(val,i,v));const d=mk('button',{textContent:'🗑 حذف / remove',className:'x'});d.onclick=()=>{val.splice(i,1);draw()};w.append(d);f.append(w)});
+    const a=mk('button',{textContent:'＋ افزودن / add',className:'s'});a.onclick=()=>{val.push(val.length?blank(val[0]):'');draw()};f.append(a);
+  }else Object.keys(val).forEach(k=>f.append(node(val,k,val[k])));
+  return f}
+function draw(){const f=$('form');f.innerHTML='';Object.keys(data).forEach(k=>f.append(node(data,k,data[k])))}
+async function open_(){
+  data=await (await fetch('/content.json',{cache:'no-store'})).json();$('login').hidden=true;$('ed').hidden=false;draw()}
+$('go').onclick=async()=>{
+  const r=await fetch('/api/login',{method:'POST',body:JSON.stringify({user:$('u').value,pass:$('p').value})});
+  if(!r.ok){$('err').textContent='نام کاربری یا رمز اشتباه است';return}
+  token=sessionStorage.t=(await r.json()).token;open_()};
+$('p').onkeydown=e=>e.key==='Enter'&&$('go').click();
+$('save').onclick=async()=>{
+  const r=await fetch('/api/content',{method:'PUT',headers:{Authorization:'Bearer '+token},body:JSON.stringify(data,null,2)});
+  if(r.status===401){sessionStorage.removeItem('t');location.reload();return}
+  $('msg').textContent=r.ok?'✓ ذخیره شد':'خطا در ذخیره (سرور در دسترس نیست)';setTimeout(()=>$('msg').textContent='',3000)};
+if(token)open_();
+</script></body></html>

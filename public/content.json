@@ -1,0 +1,252 @@
+{
+  "name": {
+    "fa": "مهراب بوژمهرانی",
+    "en": "Mehrab Boozhmehrani"
+  },
+  "wordmark": {
+    "fa": "مهراب",
+    "en": "MEHRAB"
+  },
+  "role": {
+    "fa": "برنامه‌نویس پایتون و طراح وب‌سایت",
+    "en": "Python Developer & Web Designer"
+  },
+  "location": {
+    "fa": "نیشابور، ایران",
+    "en": "Neyshabur, Iran"
+  },
+  "intro": {
+    "fa": "ایده‌ها را به تجربه‌هایی زیبا و کاربردی تبدیل می‌کنم.",
+    "en": "Turning ideas into useful digital experiences."
+  },
+  "about": {
+    "fa": "مهراب بوژمهرانی هستم، برنامه‌نویس پایتون و توسعه‌دهنده وب از نیشابور. از مبانی پایتون شروع کردم و کم‌کم به برنامه‌نویسی شی‌گرا، بازی‌سازی، رابط‌های گرافیکی، تحلیل داده و هوش مصنوعی رسیدم. وب‌سایت هیأت شطرنج نیشابور را هم طراحی و راه‌اندازی کرده‌ام. در کنار برنامه‌نویسی، سال‌هاست شطرنج بازی می‌کنم و در مسابقات شهرستانی و استانی مقام کسب کرده‌ام.",
+    "en": "I am Mehrab Boozhmehrani, a Python programmer and web developer from Neyshabur, Iran. My path runs from Python fundamentals through OOP, game development, GUI apps and data analysis to introductory AI. I also designed and built the Neyshabur Chess Association website."
+  },
+  "email": "mehrabboozhmehrani30@gmail.com",
+  "phone": "09931929016",
+  "github": "https://github.com/MehrabBoozhmehrani",
+  "instagram": "https://instagram.com/mehrab_boozhmehrani",
+  "instagramWeb": "https://instagram.com/mb_webdesign_",
+  "projects": [
+    {
+      "title": {
+        "fa": "وب‌سایت هیأت شطرنج نیشابور",
+        "en": "Neyshabur Chess Association Website"
+      },
+      "desc": {
+        "fa": "اخبار، اطلاعیه‌ها، مسابقات و شعر شطرنجیِ روزانه برای شطرنج‌بازان شهرستان نیشابور.",
+        "en": "News, announcements, tournaments and a daily chess poem for Neyshabur County chess."
+      },
+      "url": "https://neyshabur-chess.vercel.app/"
+    }
+  ],
+  "services": [
+    {
+      "title": {
+        "fa": "طراحی وب‌سایت",
+        "en": "Professional Websites"
+      },
+      "desc": {
+        "fa": "طراحی و پیاده‌سازی وب‌سایت‌های حرفه‌ای، سریع و واکنش‌گرا، متناسب با هویت شما.",
+        "en": "Fast, responsive, professionally designed websites tailored to your identity."
+      },
+      "price": {
+        "fa": "از 200.000.000 ریال",
+        "en": "From $75"
+      },
+      "unit": {
+        "fa": "سایت‌های حرفه‌ای",
+        "en": "Professional websites"
+      }
+    },
+    {
+      "title": {
+        "fa": "برنامه‌نویسی پایتون",
+        "en": "Python Programming"
+      },
+      "desc": {
+        "fa": "ساخت ابزار و اسکریپت‌های کاربردی پایتون برای خودکار کردن کارهای تکراری.",
+        "en": "Useful Python tools and scripts that automate repetitive work."
+      },
+      "price": {
+        "fa": "25.000.000 ریال",
+        "en": "$9"
+      },
+      "unit": {
+        "fa": "هر پروژه",
+        "en": "Per project"
+      }
+    },
+    {
+      "title": {
+        "fa": "ساخت اپلیکیشن ساده",
+        "en": "Simple App Development"
+      },
+      "desc": {
+        "fa": "ساخت برنامه‌های دسکتاپ ساده با رابط گرافیکی روان و کاربرپسند.",
+        "en": "Simple desktop applications with a smooth, friendly interface."
+      },
+      "price": {
+        "fa": "100.000.000 ریال",
+        "en": "$38"
+      },
+      "unit": {
+        "fa": "هر پروژه",
+        "en": "Per project"
+      }
+    }
+  ],
+  "skills": [
+    {
+      "category": {
+        "fa": "برنامه‌نویسی پایتون",
+        "en": "Python Programming"
+      },
+      "items": [
+        "Python",
+        "OOP",
+        "Tkinter",
+        "Pygame"
+      ]
+    },
+    {
+      "category": {
+        "fa": "توسعه وب",
+        "en": "Web Development"
+      },
+      "items": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ]
+    },
+    {
+      "category": {
+        "fa": "داده و هوش مصنوعی",
+        "en": "Data & AI"
+      },
+      "items": [
+        "NumPy",
+        "Pandas",
+        "Matplotlib",
+        "OpenCV",
+        "Prompt Engineering"
+      ]
+    },
+    {
+      "category": {
+        "fa": "ابزارها",
+        "en": "Tools"
+      },
+      "items": [
+        "Git",
+        "GitHub"
+      ]
+    }
+  ],
+  "awards": [
+    {
+      "fa": "مقام سوم زیر ۸ سال پسران استان — ۱۳۹۷",
+      "en": "3rd Place — Provincial Boys U8 — 2018"
+    },
+    {
+      "fa": "مقام دوم زیر ۸ سال پسران (برق‌آسا) — ۱۳۹۸",
+      "en": "2nd Place — Boys U8 Blitz — 2019"
+    },
+    {
+      "fa": "مقام اول زیر ۱۲ سال پسران — ۱۳۹۸",
+      "en": "1st Place — Boys U12 — 2019"
+    },
+    {
+      "fa": "مقام دوم زیر ۱۰ سال پسران — ۱۳۹۸",
+      "en": "2nd Place — Boys U10 — 2019"
+    },
+    {
+      "fa": "مقام پنجم زیر ۱۰ سال پسران استان — ۱۳۹۹",
+      "en": "5th Place — Provincial Boys U10 — 2020"
+    },
+    {
+      "fa": "مقام سوم زیر ۱۲ سال پسران — ۱۴۰۱",
+      "en": "3rd Place — Boys U12 — 2022"
+    },
+    {
+      "fa": "مقام اول زیر ۱۲ سال پسران — ۱۴۰۱",
+      "en": "1st Place — Boys U12 — 2022"
+    },
+    {
+      "fa": "مقام اول زیر ۱۲ سال پسران (برق‌آسا) — ۱۴۰۱",
+      "en": "1st Place — Boys U12 Blitz — 2022"
+    },
+    {
+      "fa": "مقام دوم زیر ۱۲ سال پسران — ۱۴۰۱",
+      "en": "2nd Place — Boys U12 — 2022"
+    },
+    {
+      "fa": "مقام سوم تیمی استان با تیم نیشابور — ۱۴۰۲",
+      "en": "3rd Place — Provincial Team Championship with Neyshabur — 2023"
+    }
+  ],
+  "certificates": [
+    {
+      "title": {
+        "fa": "مقدمات پایتون ۱",
+        "en": "Python Fundamentals I"
+      },
+      "date": "2024/08/05",
+      "file": "/certificates/مقدمات یک.pdf"
+    },
+    {
+      "title": {
+        "fa": "مقدمات پایتون ۲",
+        "en": "Python Fundamentals II"
+      },
+      "date": "2024/09/20",
+      "file": "/certificates/مقدمات دو.pdf"
+    },
+    {
+      "title": {
+        "fa": "پایتون متوسط",
+        "en": "Intermediate Python"
+      },
+      "date": "2024/11/05",
+      "file": "/certificates/متوسطه پایتون.pdf"
+    },
+    {
+      "title": {
+        "fa": "بازی‌سازی با پایتون",
+        "en": "Game Development with Python"
+      },
+      "date": "2025/01/26",
+      "file": "/certificates/بازی سازی.pdf"
+    },
+    {
+      "title": {
+        "fa": "ساخت اپلیکیشن با پایتون",
+        "en": "Application Development with Python"
+      },
+      "date": "2025/07/29",
+      "file": "/certificates/اپلیکیشن سازی.pdf"
+    },
+    {
+      "title": {
+        "fa": "علم داده با پایتون",
+        "en": "Data Science with Python"
+      },
+      "date": "2025/11/05",
+      "file": "/certificates/علم داده.pdf"
+    },
+    {
+      "title": {
+        "fa": "مبانی هوش مصنوعی",
+        "en": "Introduction to AI"
+      },
+      "date": "2026/09/23",
+      "file": "/certificates/هوش مصنوعی1.pdf"
+    }
+  ],
+  "focus": {
+    "fa": "طراحی وب و پایتون",
+    "en": "WEB DESIGN & PYTHON"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "mehrab-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mehrab Boozhmehrani portfolio - zero dependencies, no npm install needed",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "engines": { "node": ">=16" }
+}
